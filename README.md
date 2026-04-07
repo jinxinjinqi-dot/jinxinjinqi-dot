@@ -1,16 +1,17 @@
-## Hi there 👋
+### 👨‍💻 我是 [jinxinjinqi]
 
-<!--
-**jinxinjinqi-dot/jinxinjinqi-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🧠 最近在忙什么
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📈 动态统计
+<!-- 访客计数器 -->
+![访客数量](https://visitor-badge.laobi.icu/badge?page_id=jinxinjinqi-dot.jinxinjinqi-dot)
+
+
+---
+
+### 🔥 我的 GitHub 热力图
+![GitHub 活跃度](https://github-readme-activity-graph.vercel.app/graph?username=jinxinjinqi-dot&theme=github-compact)
